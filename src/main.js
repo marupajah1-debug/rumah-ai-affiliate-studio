@@ -1,5 +1,5 @@
 import { createClient } from '@supabase/supabase-js';
-import '../style.css';
+import './style.css';
 const url=import.meta.env.VITE_SUPABASE_URL, key=import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY;
 const supabase=(url&&key)?createClient(url,key):null;
 const agents=['Direktur AI','Riset Produk','Strategi','Penulis Skrip','Copywriter','Storyboard','Visual','Voice Over','Editor','Quality Control'];
