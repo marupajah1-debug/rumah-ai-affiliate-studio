@@ -1,1 +1,73 @@
-*{box-sizing:border-box}body{margin:0;background:#16122b;color:#f6f4ff;font-family:system-ui,sans-serif}main{max-width:900px;margin:auto;padding:18px}header{display:flex;align-items:center;gap:12px;margin:10px 0 24px}.logo{font-size:35px}h1{margin:0;font-size:24px}header p,footer{color:#aaa4c7;margin:4px 0}.pill{margin-left:auto;background:#5141a8;border-radius:20px;padding:6px 12px}.office,.panel{border:1px solid #494064;background:#211c3d;border-radius:18px;padding:16px;margin:14px 0}.room{text-align:center;background:linear-gradient(130deg,#5141a8,#312455);padding:22px;border-radius:14px}.big{font-size:60px}.agents{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin-top:12px}.agent{background:#30294e;padding:12px;border-radius:12px;display:grid;grid-template-columns:40px 1fr;align-items:center;gap:5px}.agent div{font-size:25px}.agent small{font-weight:600}.agent span{grid-column:2;color:#93e4b5;font-size:12px}label{display:block;margin:14px 0;color:#d8d2ef}input,select{display:block;width:100%;padding:13px;border-radius:10px;border:1px solid #655b85;background:#17132b;color:white;margin-top:7px;font-size:16px}button{width:100%;border:0;border-radius:12px;padding:14px;background:#8b72ff;color:white;font-size:16px;font-weight:700;margin-top:8px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#17132b;padding:12px;border-radius:10px}.warn{color:#ffc98b}footer{text-align:center;font-size:12px;margin:25px 0}@media(min-width:600px){.agents{grid-template-columns:repeat(5,1fr)}}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0b1020;
+  color: #ffffff;
+}
+
+main {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+}
+
+header {
+  text-align: center;
+  padding: 30px 15px;
+  background: linear-gradient(135deg, #172554, #312e81);
+  border-radius: 18px;
+  margin-bottom: 25px;
+}
+
+header .logo {
+  font-size: 45px;
+}
+
+h1 {
+  font-size: 30px;
+  margin: 10px 0;
+}
+
+p {
+  color: #cbd5e1;
+  line-height: 1.6;
+}
+
+button, a {
+  display: inline-block;
+  padding: 13px 20px;
+  background: #16a34a;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover, a:hover {
+  background: #15803d;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 13px;
+  margin: 8px 0;
+  border-radius: 9px;
+  border: 1px solid #475569;
+  background: #1e293b;
+  color: white;
+}
+
+#app > div {
+  background: #172033;
+  padding: 20px;
+  margin: 15px 0;
+  border-radius: 14px;
+  border: 1px solid #334155;
+}
